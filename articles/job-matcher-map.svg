@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" role="img" aria-labelledby="t d" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">How the scoring changed</title>
+<desc id="d">Three versions on the left, each with the problem it caused on the right: keyword counting ignored what jobs ask for; checking requirements let soft skills score 100; adding an evidence rule let industry words score 100; the final rule needs a named data skill.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6470"/></marker></defs>
+<rect width="760" height="520" fill="#ffffff"/>
+<g font-size="14" font-weight="700" fill="#5b6470"><text x="30" y="32">WHAT I TRIED</text><text x="430" y="32">WHAT WENT WRONG</text></g>
+<g stroke-width="1.5">
+<g fill="#eaf2fb" stroke="#3b73af"><rect x="30" y="50" width="300" height="80" rx="10"/><rect x="30" y="170" width="300" height="80" rx="10"/><rect x="30" y="290" width="300" height="80" rx="10"/></g>
+<g fill="#fdf0ea" stroke="#c2603a"><rect x="430" y="50" width="300" height="80" rx="10"/><rect x="430" y="170" width="300" height="80" rx="10"/><rect x="430" y="290" width="300" height="80" rx="10"/></g>
+<rect x="30" y="410" width="700" height="80" rx="10" fill="#e8f5ee" stroke="#2f8159"/></g>
+<g stroke="#5b6470" stroke-width="1.8" fill="none" marker-end="url(#a)"><path d="M330 90H426"/><path d="M330 210H426"/><path d="M330 330H426"/><path d="M580 130V150H180V166"/><path d="M580 250V270H180V286"/><path d="M580 370V390H380V406"/></g>
+<g font-size="17" font-weight="700" fill="#1d2430"><text x="48" y="84">1. Count keywords</text><text x="48" y="204">2. Check each requirement</text><text x="48" y="324">3. Ask for evidence</text><text x="448" y="84">Ignored what jobs ask for</text><text x="448" y="204">IT helpdesk job: 100</text><text x="448" y="324">Sheet metal job: 100</text><text x="48" y="444">4. Require a named data skill</text></g>
+<g font-size="14" fill="#3d4653"><text x="48" y="109">Add points for words I like</text><text x="48" y="229">Score = share I meet</text><text x="48" y="349">A skill, or a field I know</text><text x="448" y="109">High scores for jobs I can’t do</text><text x="448" y="229">Matched only soft skills</text><text x="448" y="349">Matched mostly on “manufacturing”</text><text x="48" y="469">Without one, the score is capped. 233 of 604 saved jobs dropped off the list.</text></g>
+</svg>
